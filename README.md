@@ -21,7 +21,7 @@ published with the same weight as positives.
 | 3 | [KSR-16 — Free-Form Python AST RSI](papers/ksr16-freeform-ast-rsi.md) | Bounded positive | 50W/7L, 34W/14L, 28W/19L; 1/3 real patches |
 | 4 | [E172 — Improving the Improvement Process](papers/e172-improving-the-improvement-process.md) | Supported (bounded) | +0.0672, CI 0.0614–0.0731 |
 | 5 | [E421-D — Three-Host Distributed Verified RSI](papers/e421d-three-host-distributed-rsi.md) | Supported | 24/24 vs 5 best single host; 0 poison |
-| 6 | [E437-R — Lineage Retraction and Rebuild](papers/e437r-lineage-retraction.md) | Supported | 0/8 forbidden after merge; 100% rebuild |
+| 6 | [E437-R — Lineage Retraction and Rebuild](papers/e437r-lineage-retraction.md) | Supported | rebuild solves 24/24 affected tasks; delete-only 0/24 |
 | 7 | [KSR-22 — Ultimate RSI Evolution](papers/ksr22-ultimate-rsi-negative.md) | **Negative** | 0.1920 vs 0.1789, not supported; 2/18 Holm |
 | 8 | [KSR-22R — Selector-Signal Gate Fails](papers/ksr22r-selector-signal-gate-fails.md) | **Negative** | partial r −0.0686, p=0.630 |
 | 9 | [LEV-1 — Level E Not Supported](papers/lev1-level-e-not-supported.md) | **Negative** | +0.013 at p=0.055; second step −0.003 |
