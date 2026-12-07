@@ -1,0 +1,127 @@
+{
+  "schema": "cain42.papers.catalog.v1",
+  "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED \u00b7 EXTERNAL REVIEW: NOT YET OBTAINED",
+  "count": 12,
+  "items": [
+    {
+      "id": "PAPER-01",
+      "kind": "Research Paper",
+      "cat": "research",
+      "slug": "PAPER-01-CAIN42-AGI-RSI-SUPERORGANISM-2026-12-07",
+      "title": "CAIN-42: An AGI\u2013RSI Superorganism Architecture on a Byzantine Trust Fabric (v2.0.0)",
+      "seal": "KSR-92 \u00b7 OMEGA-000002065 \u00b7 E356 \u00b7 E464",
+      "summary": "Flagship synthesis paper covering governed shared memory, multi-hour bounded swarms, zero-lag kill-switch, sealed KSR-8\u2192KSR-92 evidence (confirmed results and informative nulls), and IP boundaries.",
+      "evidence_url": "https://cainstudio.online/agi-evidence-index.html"
+    },
+    {
+      "id": "PAPER-02",
+      "kind": "Research Paper",
+      "cat": "research",
+      "slug": "PAPER-02-KSR92-SHARED-MECHANISM-AUDIT",
+      "title": "KSR-92: Testing Shared Mechanism Discovery \u2014 Zero Shared Operators, Polynomial Class Reuse (0.153), and Informative Nulls",
+      "seal": "OMEGA-000002065 \u00b7 Merkle dfc7ff708cbb7c65\u2026",
+      "summary": "Preregistered 20-seed \u00d7 10-generation \u00d7 13-control forensic audit finding 0 shared hidden operators across lineages (2 of 4 KSR-91 operators were coordinate-equivalent), confirming class reuse cuts held-out discovery cost to 0.153, and recording +0.0091 evolving-vs-frozen as an informative null.",
+      "evidence_url": "https://clawx.click/evidence/ksr92-shared-mechanism-discovery-2026-12-07/"
+    },
+    {
+      "id": "PAPER-03",
+      "kind": "Research Paper",
+      "cat": "research",
+      "slug": "PAPER-03-KSR81R-KSR84R-AUTONOMOUS-INVENTION",
+      "title": "KSR-81R & KSR-84R: Multi-Arm Autonomous Primitive Invention, Second-Order Meta-Improvement, and Deterministic Replay",
+      "seal": "OMEGA-000002034 \u00b7 Replay 2f10d5d8\u2026",
+      "summary": "Analysis of the preregistered 16-arm KSR-81R invention and meta-improvement campaign and the KSR-84R deterministic replay package (15/16 arms bit-identical across seeds 1000\u20131007; private engine source withheld).",
+      "evidence_url": "https://github.com/cainstudio/cain42-ksr81r-engine-replay"
+    },
+    {
+      "id": "PAPER-04",
+      "kind": "Research Paper",
+      "cat": "research",
+      "slug": "PAPER-04-KSR84-KSR90-FAILURE-TO-SYNTHESIS",
+      "title": "KSR-84 \u2192 KSR-90: From Unrepairable Failure Classes (0/116) to Latent-Factor Action Synthesis and Compact Polynomial Recovery",
+      "seal": "OMEGA-000002042 \u00b7 2052 \u00b7 2054 \u00b7 2055 \u00b7 2056",
+      "summary": "Traces the diagnostic chain from KSR-84's 0/116 unrepairable failure class through KSR-85/87/89 latent-factor repair synthesis and KSR-88 compact polynomial recovery\u2014preserving KSR-83's packaging seal denial transparently.",
+      "evidence_url": "https://clawx.click/evidence/ksr87-latent-factor-action-synthesis-2026-12-06/"
+    },
+    {
+      "id": "PAPER-05",
+      "kind": "Research Paper",
+      "cat": "research",
+      "slug": "PAPER-05-E356-E155-BYZANTINE-COLLECTIVE-CORRECTNESS",
+      "title": "E356 & E155: Governed Collective Correctness Under Byzantine Error vs. General Superorganism Superiority",
+      "seal": "E155 (Negative) \u00b7 E356 (Sealed, Preregistered)",
+      "summary": "Dual-record analysis separating what the preregistered evidence actually supports (E356: governed collective correctness under Byzantine error) from what it does not support (E155: general colony-vs-single superiority).",
+      "evidence_url": "https://cainstudio.online/agi-evidence-index.html"
+    },
+    {
+      "id": "PAPER-06",
+      "kind": "Research Paper",
+      "cat": "research",
+      "slug": "PAPER-06-E464-PROMOTION-GATE-TRUTH-MAINTENANCE",
+      "title": "E464: Evidence-Bound Promotion Gates & Truth Maintenance Under Retraction in Governed Shared Memory",
+      "seal": "e464-promotion-gate-2026-11-28 \u00b7 E464-T",
+      "summary": "Examines two core failure modes of self-modifying shared-memory systems: promoting candidates whose effect already ended (1,200/1,200 refused by fresh held-out check per seed) and forged/retracted derivation support sets.",
+      "evidence_url": "https://clawx.click/evidence/e464-promotion-gate-2026-11-28/"
+    },
+    {
+      "id": "WP-01",
+      "kind": "Whitepaper",
+      "cat": "whitepaper",
+      "slug": "WP-01-ONE-GOVERNED-SHARED-MEMORY",
+      "title": "Whitepaper 01: One Governed Shared Memory \u2014 Real-Time Mutual Agent Visibility With an Authority Firewall",
+      "seal": "Architecture Whitepaper \u00b7 PP-05 / PP-10 (UNFILED)",
+      "summary": "How every agent in a trust domain sees what every other AI agent is doing in real time through one tenant-scoped hash-chained WAL memory\u2014without memory ever granting execution authority or allowing unverified RSI propagation.",
+      "evidence_url": "https://cainstudio.online/ip-roadmap.html"
+    },
+    {
+      "id": "WP-02",
+      "kind": "Whitepaper",
+      "cat": "whitepaper",
+      "slug": "WP-02-LONG-HORIZON-MISSIONS-KILL-SWITCH",
+      "title": "Whitepaper 02: Multi-Hour Autonomous Swarm Missions With Human-Bounded Leases & Zero-Lag Scoped Kill-Switch",
+      "seal": "Architecture Whitepaper \u00b7 PP-10 (UNFILED)",
+      "summary": "Design blueprint for running autonomous RSI swarms for hours without per-step human approval: non-self-renewable human-signed hierarchical leases, asymmetric downgrade, cross-process WAL kill-switch, and M-of-N recovery.",
+      "evidence_url": "https://cainstudio.online/ip-roadmap.html"
+    },
+    {
+      "id": "WP-03",
+      "kind": "Whitepaper",
+      "cat": "whitepaper",
+      "slug": "WP-03-SEVEN-MOAT-BYZANTINE-TRUST-FABRIC",
+      "title": "Whitepaper 03: The Seven-Moat Byzantine Trust Fabric & Dual-Channel Execution Governance",
+      "seal": "Canonical Architecture \u00b7 PP-01\u2013PP-04, PP-06 (UNFILED)",
+      "summary": "Why conversational prompt filters fail on autonomous agents and how CAIN-42's seven canonical moats govern the execution channel via MCPGate and ClawX offline-verifiable evidence.",
+      "evidence_url": "https://cainstudio.online/2027.html"
+    },
+    {
+      "id": "WP-04",
+      "kind": "Whitepaper",
+      "cat": "whitepaper",
+      "slug": "WP-04-VERIFIABLE-EVALUATION-ANTI-RESURRECTION",
+      "title": "Whitepaper 04: Verifiable Evaluation Registries, Behavioral-Closure Novelty Gating & Anti-Resurrection Merge",
+      "seal": "Architecture Whitepaper \u00b7 PP-08 / PP-09 (UNFILED)",
+      "summary": "Protocol-level defenses against the four primary gaming vectors in self-improving AI: denominator cherry-picking, Sybil run inflation, semantic-wrapper fake novelty, and renamed resurrection of removed modifications.",
+      "evidence_url": "https://cainstudio.online/ip-roadmap.html"
+    },
+    {
+      "id": "WP-05",
+      "kind": "Whitepaper",
+      "cat": "whitepaper",
+      "slug": "WP-05-EXECUTION-INTEGRITY-ORACLE-STACK",
+      "title": "Whitepaper 05: Untrusted-Context Provenance Typing, Team-Pair Leases & 5-Layer Isolated Code Verification Oracles",
+      "seal": "Architecture Whitepaper \u00b7 PP-11, PP-13, PP-14 (UNFILED Candidates)",
+      "summary": "Execution-channel defenses for autonomous coding and multi-agent swarms: 5-tier context typing blocking agent self-promotion, dynamic pair-contract drift leases, and 5-layer isolated verification oracles (AST salvage, Hypothesis, Z3/SymPy, differential).",
+      "evidence_url": "https://cainstudio.online/ip-roadmap.html"
+    },
+    {
+      "id": "WP-06",
+      "kind": "Whitepaper",
+      "cat": "whitepaper",
+      "slug": "WP-06-OPEN-EVIDENCE-IP-AND-TRADE-SECRET-STRATEGY",
+      "title": "Whitepaper 06: Open Verifiable Evidence, Multi-Family Protocol Patents (UNFILED), and Trade-Secret Engine Governance",
+      "seal": "IP Strategy Whitepaper \u00b7 FIRME AI CORPORATION \u00b7 UNFILED",
+      "summary": "Why FIRME AI CORPORATION publishes open, offline-verifiable evidence while targeting focused runtime governance protocols for multi-family patent protection and keeping internal KSR synthesis engines strictly confidential as trade secrets.",
+      "evidence_url": "https://github.com/cainstudio/CAIN-42-Superorganism/discussions/1"
+    }
+  ]
+}
