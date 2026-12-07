@@ -27,6 +27,20 @@ published with the same weight as positives.
 | 9 | [LEV-1 — Level E Not Supported](papers/lev1-level-e-not-supported.md) | **Negative** | +0.013 at p=0.055; second step −0.003 |
 | 10 | [LEV-2 — The Improver Does Not Improve Itself](papers/lev2-improver-not-improved.md) | **Negative** | self-rewrite −0.0161; worse than random −0.0203 |
 
+## Evidence briefs and catalog
+
+- [40 auto-derived evidence briefs](papers/BRIEFS.md) — one per signed snapshot, most recent with a
+  real headline first. A brief reproduces the snapshot's own verdict and headline; it is not a full
+  paper and does not upgrade a negative.
+- [Complete catalog](papers/CATALOG.md) — every one of the 619 signed snapshots that carries a
+  verdict and a status line, listed with that verdict. Negatives sit beside positives.
+
+Regenerate with:
+
+```bash
+python3 scripts/generate_evidence_briefs.py --snapshots /path/to/clawx-site --out . --limit 40
+```
+
 ## Replication
 
 - [REPLICATION_CALL.md](REPLICATION_CALL.md) — what to run, what counts as a reproduction or a falsification.

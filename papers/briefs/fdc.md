@@ -1,0 +1,39 @@
+# fdc — FORECAST_DOCKET_VERIFIED
+
+**CAIN-42 evidence brief · auto-derived from the signed snapshot · NOT A FULL PAPER**
+
+> **Status:** AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · EXTERNAL REPRODUCTION: 0
+>
+> **Snapshot status:** AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL
+>
+> **Verdict:** `FORECAST_DOCKET_VERIFIED`
+>
+> **Snapshot time:** 2026-11-28T22:22:15Z
+
+## Headline (the snapshot's own words)
+
+- **members**: 5
+- **supported**: 4
+- **negatives**: 1
+- **all_valid**: true
+- **scope_root**: 8b6fcb3f47cf168ae4dc65994249ffc28d16f8e7c0a4d42dd13c744aa9d76f34
+- **model_calls**: 0
+- _2 nested field(s) omitted; see the snapshot._
+
+## External review
+
+Not recorded in the snapshot.
+
+## Verification
+
+- Snapshot: `clawx-site/fdc-snapshot.json`
+- Bundle: https://clawx.click/evidence/fdc-forecast-docket-2026-11-29/
+
+A brief reproduces the snapshot's verdict and headline; it does not re-run the study and does
+not upgrade a negative. Read the bundle and run its verifier before relying on any number.
+
+## Status
+
+```
+AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · EXTERNAL REPRODUCTION: 0
+```
