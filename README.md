@@ -29,6 +29,7 @@ published with the same weight as positives.
 | 11 | [KSR-96 — GAP-OP: diagnosis-conditioned synthesis](papers/ksr96-gap-op.md) | **Partial** | H1 +0.60, H9 +0.20, H10 +0.37; **H4 −0.20 vs human**, **H8 0.00** |
 | 12 | [KSR-97 — Clean-room replication protocol](papers/ksr97-clean-room-protocol.md) | Design | R1–R3 internal; **R4 external, NOT OBTAINED** |
 | 13 | [KSR-98 — GAP-OP-FIX: the two failures repaired](papers/ksr98-gap-op-fix.md) | **Fix confirmed** | H8 0.00→**+1.00**; H4 −0.20→**0.00 (tie)**; ceiling-limited elsewhere |
+| 14 | [KSR-101 — CBSA-CLEAN: the wall is real](papers/ksr101-cbsa-clean.md) | **Negative for curiosity** | CBSA == G2; human +0.342; 2× compute +0.343; humans 0.85 vs G2 0.51 |
 
 ## Evidence briefs and catalog
 
