@@ -62,6 +62,8 @@ def main() -> int:
     ap.add_argument("--snapshots", required=True)
     ap.add_argument("--out", required=True)
     ap.add_argument("--limit", type=int, default=40)
+    ap.add_argument("--all-useful", action="store_true",
+                    help="emit every snapshot with a string/scalar headline (ignores --limit)")
     a = ap.parse_args()
     snap = Path(a.snapshots)
     out = Path(a.out)
@@ -98,6 +100,8 @@ def main() -> int:
 
     rows.sort(key=lambda r: (usefulness(r), r["at"], r["mtime"]), reverse=True)
     candidates = [r for r in rows if r["slug"] not in DEEP]
+    if a.all_useful:
+        a.limit = sum(1 for r in candidates if usefulness(r) == 2)
     chosen = [r for r in candidates if usefulness(r) == 2][: a.limit]
     if len(chosen) < a.limit:
         chosen += [r for r in candidates if usefulness(r) == 1][: a.limit - len(chosen)]
