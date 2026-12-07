@@ -28,6 +28,7 @@ published with the same weight as positives.
 | 10 | [LEV-2 — The Improver Does Not Improve Itself](papers/lev2-improver-not-improved.md) | **Negative** | self-rewrite −0.0161; worse than random −0.0203 |
 | 11 | [KSR-96 — GAP-OP: diagnosis-conditioned synthesis](papers/ksr96-gap-op.md) | **Partial** | H1 +0.60, H9 +0.20, H10 +0.37; **H4 −0.20 vs human**, **H8 0.00** |
 | 12 | [KSR-97 — Clean-room replication protocol](papers/ksr97-clean-room-protocol.md) | Design | R1–R3 internal; **R4 external, NOT OBTAINED** |
+| 13 | [KSR-98 — GAP-OP-FIX: the two failures repaired](papers/ksr98-gap-op-fix.md) | **Fix confirmed** | H8 0.00→**+1.00**; H4 −0.20→**0.00 (tie)**; ceiling-limited elsewhere |
 
 ## Evidence briefs and catalog
 
