@@ -1,35 +1,47 @@
-# CAIN-42 — RSI papers and open replication call
+# CAIN-42 — RSI evidence papers and open replication call
 
 **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · EXTERNAL REPRODUCTION: 0**
 
-This repository holds CAIN-42's bounded recursive-self-improvement write-ups and the packages
-needed to check them. It is **not** a claim of AGI. The strongest results are on constructed
-microcosms; the system fails ARC-AGI-2 (0/120); external review has not been obtained; independent
-reproductions are zero.
+This repository holds CAIN-42's bounded recursive-self-improvement write-ups. It is **not** a
+claim of AGI. The results are on constructed microcosms; the strongest system fails ARC-AGI-2
+(0/120); external review has not been obtained; independent reproductions are zero. Negatives are
+published with the same weight as positives.
 
-## Papers
+## Overview
 
-- [Bounded Recursive Self-Improvement in Constructed Microcosms (2026-12-07)](paper/CAIN42_BOUNDED_RSI_2026-12-07.md)
-  — sealed results, published negatives, limitations, and the replication call.
+- [Bounded Recursive Self-Improvement in Constructed Microcosms](paper/CAIN42_BOUNDED_RSI_2026-12-07.md)
+  — the master paper: method, headline results, negatives, limitations, patent families, replication call.
+
+## Study papers
+
+| # | Paper | Verdict | Headline |
+|---|---|---|---|
+| 1 | [E270 — Quotient/Preimage Feasibility Gates](papers/e270-quotient-preimage-rsi.md) | Supported (bounded) | 316/336 vs 250 (p=3.8e-19); ARC-AGI-2 0/120 |
+| 2 | [E248 — Credit-Assigned Archive AST Search](papers/e248-credit-assigned-archive-rsi.md) | Partial | 140/228 vs 127 (p=0.0155); 6/8 hypotheses |
+| 3 | [KSR-16 — Free-Form Python AST RSI](papers/ksr16-freeform-ast-rsi.md) | Bounded positive | 50W/7L, 34W/14L, 28W/19L; 1/3 real patches |
+| 4 | [E172 — Improving the Improvement Process](papers/e172-improving-the-improvement-process.md) | Supported (bounded) | +0.0672, CI 0.0614–0.0731 |
+| 5 | [E421-D — Three-Host Distributed Verified RSI](papers/e421d-three-host-distributed-rsi.md) | Supported | 24/24 vs 5 best single host; 0 poison |
+| 6 | [E437-R — Lineage Retraction and Rebuild](papers/e437r-lineage-retraction.md) | Supported | 0/8 forbidden after merge; 100% rebuild |
+| 7 | [KSR-22 — Ultimate RSI Evolution](papers/ksr22-ultimate-rsi-negative.md) | **Negative** | 0.1920 vs 0.1789, not supported; 2/18 Holm |
+| 8 | [KSR-22R — Selector-Signal Gate Fails](papers/ksr22r-selector-signal-gate-fails.md) | **Negative** | partial r −0.0686, p=0.630 |
+| 9 | [LEV-1 — Level E Not Supported](papers/lev1-level-e-not-supported.md) | **Negative** | +0.013 at p=0.055; second step −0.003 |
+| 10 | [LEV-2 — The Improver Does Not Improve Itself](papers/lev2-improver-not-improved.md) | **Negative** | self-rewrite −0.0161; worse than random −0.0203 |
 
 ## Replication
 
-- [REPLICATION_CALL.md](REPLICATION_CALL.md) — what to run, what counts as a reproduction, what
-  counts as a falsification.
+- [REPLICATION_CALL.md](REPLICATION_CALL.md) — what to run, what counts as a reproduction or a falsification.
 - Public evidence index: <https://clawx.click/evidence/>
 - Reviewer entry point: <https://clawx.click/review-rsi.html>
-- KSR-16 verify kit: <https://clawx.click/evidence/ksr16-freeform-ast-rsi-2026-12-02/KSR16_EXTERNAL_REPRODUCTION_PACKAGE/>
 
-Every number in the paper links to a signed bundle with a standalone verifier. A clean failure is
-as useful as a reproduction; both will be linked.
+Every number links to a signed bundle with a standalone verifier. A clean failure is as useful as
+a reproduction; both will be linked.
 
 ## The patent program
 
-We are preparing **provisional filings; nothing has been filed.** The program covers five mechanism
-families — an installation gate (PP-08), mission-epoch swarm coordination (PP-09), a governed
-self-modification lifecycle (PP-10), a long-horizon trajectory firewall (PP-11), and behaviour-keyed
-recall of learned skills (PP-12). We deliberately do **not** claim "AGI", "RSI" or "superorganism"
-as an invention: a patent needs a specific mechanism.
+Five mechanism families, none filed yet: an installation gate (PP-08), mission-epoch swarm
+coordination (PP-09), a governed self-modification lifecycle (PP-10), a long-horizon trajectory
+firewall (PP-11), and behaviour-keyed recall of learned skills (PP-12). We deliberately do **not**
+claim "AGI", "RSI" or "superorganism" as an invention: a patent needs a specific mechanism.
 
 ## Licence
 
