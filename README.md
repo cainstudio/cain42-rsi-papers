@@ -26,6 +26,8 @@ published with the same weight as positives.
 | 8 | [KSR-22R — Selector-Signal Gate Fails](papers/ksr22r-selector-signal-gate-fails.md) | **Negative** | partial r −0.0686, p=0.630 |
 | 9 | [LEV-1 — Level E Not Supported](papers/lev1-level-e-not-supported.md) | **Negative** | +0.013 at p=0.055; second step −0.003 |
 | 10 | [LEV-2 — The Improver Does Not Improve Itself](papers/lev2-improver-not-improved.md) | **Negative** | self-rewrite −0.0161; worse than random −0.0203 |
+| 11 | [KSR-96 — GAP-OP: diagnosis-conditioned synthesis](papers/ksr96-gap-op.md) | **Partial** | H1 +0.60, H9 +0.20, H10 +0.37; **H4 −0.20 vs human**, **H8 0.00** |
+| 12 | [KSR-97 — Clean-room replication protocol](papers/ksr97-clean-room-protocol.md) | Design | R1–R3 internal; **R4 external, NOT OBTAINED** |
 
 ## Evidence briefs and catalog
 
