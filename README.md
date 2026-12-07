@@ -38,7 +38,14 @@ published with the same weight as positives.
 Regenerate with:
 
 ```bash
-python3 scripts/generate_evidence_briefs.py --snapshots /path/to/clawx-site --out . --limit 40
+python3 scripts/generate_evidence_briefs.py --snapshots /path/to/clawx-site --out . --all-useful
+```
+
+Watch for new seals and republish automatically (every 15 minutes; add `--publish` to commit
+and push):
+
+```bash
+python3 scripts/watch_new_seals.py --snapshots /path/to/clawx-site --repo . --interval 900
 ```
 
 ## Replication
