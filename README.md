@@ -35,6 +35,7 @@ published with the same weight as positives.
 | 17 | [KSR-104 — FAIR-VAL + AMBIGUITY](papers/ksr104-fair-val-ambiguity.md) | **Separates the claims** | Human with validation **0.929** vs engine **0.996** (gap collapses); learned prior **0.863** vs **0.000**; random prior **0 vs 0** |
 | 18 | [KSR-105 — BUCKET-PRIOR: the gap is a model-class gap](papers/ksr105-bucket-prior.md) | **Fair comparison** | Bucket prior +0.990 vs global; **human with same split ties 0.000**; bitwise +1.000; verifier 36/36 |
 | 19 | [KSR-108 — G2/G3 under a noisy regime](papers/ksr108-g2g3-regime.md) | **Partial second-order** | Full update G2 +0.025 (n.s.); **meta-step G3 +0.071 over G2, +0.096 over G1**; no compounding |
+| 20 | [KSR-110 — KALMAN-TRUST: the filter learns the base, the substrate has no headroom](papers/ksr110-kalman-trust.md) | **Negative for compounding** | Kalman converges to base-oracle 0.1159; no gain over fixed step; no rise |
 
 
 ## Independent execution
