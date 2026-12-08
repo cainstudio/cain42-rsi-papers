@@ -37,6 +37,7 @@ published with the same weight as positives.
 | 19 | [KSR-108 — G2/G3 under a noisy regime](papers/ksr108-g2g3-regime.md) | **Partial second-order** | Full update G2 +0.025 (n.s.); **meta-step G3 +0.071 over G2, +0.096 over G1**; no compounding |
 | 20 | [KSR-110 — KALMAN-TRUST: the filter learns the base, the substrate has no headroom](papers/ksr110-kalman-trust.md) | **Negative for compounding** | Kalman converges to base-oracle 0.1159; no gain over fixed step; no rise |
 | 21 | [KSR-111 — SCHEDULE-LEARN: the curve rose](papers/ksr111-schedule-learn.md) | **Compounding supported** | Learnable 2-cycle: **+0.099 late−early (p=2.9e-7)**; G5 beats G4/G3; **random schedule ties** |
+| 22 | [KSR-112 — PERIOD-DETECT: 4-cycles and the growing-period boundary](papers/ksr112-period-detect.md) | **Partial** | 4-cycle compounding **+0.125**; switch recovery **+0.083**; growing period **not supported**; cold start costs H1/H5 |
 
 
 ## Independent execution
