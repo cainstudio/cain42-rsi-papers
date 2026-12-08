@@ -32,6 +32,7 @@ published with the same weight as positives.
 | 14 | [KSR-101 — CBSA-CLEAN: the wall is real](papers/ksr101-cbsa-clean.md) | **Negative for curiosity** | CBSA == G2; human +0.342; 2× compute +0.343; humans 0.85 vs G2 0.51 |
 | 15 | [KSR-102 — FITDIAG: the wall was a discarded diagnosis](papers/ksr102-fitdiag.md) | **Wall broken to human ceiling** | piecewise 0.037→0.658; bitwise 0→0.996; DIAG == HUMAN (0.842); no compounding |
 | 16 | [KSR-103 — BOUNDARY-SHIFT: validation beats the fixed human map](papers/ksr103-boundary-shift.md) | **Narrow win** | DIAG_VAL **0.9958** vs human/train/G2/2× **0.0000**; hidden breakpoint; no external |
+| 17 | [KSR-104 — FAIR-VAL + AMBIGUITY](papers/ksr104-fair-val-ambiguity.md) | **Separates the claims** | Human with validation **0.929** vs engine **0.996** (gap collapses); learned prior **0.863** vs **0.000**; random prior **0 vs 0** |
 
 ## Evidence briefs and catalog
 
