@@ -7,6 +7,19 @@ claim of AGI. The results are on constructed microcosms; the strongest system fa
 (0/120); external review has not been obtained; independent reproductions are zero. Negatives are
 published with the same weight as positives.
 
+## Independent reproduction package (published 2026-12-08)
+
+The first standalone, executable reproduction kit is now public:
+[cain-43-independent-reproduction](https://github.com/cainstudio/cain-43-independent-reproduction).
+It ships the frozen KSR-81R engine, all 40 sealed raw seeds, a 14-claim
+specification, an independent evaluator and a signed-attestation workflow. It runs
+offline in 6–12 minutes on four cores at $0.
+
+**No unaffiliated researcher has executed it yet.** Independent live engine
+reproductions remain **0**; independent scientific replications remain **0**. An
+invitation is not a reproduction. See
+[REPRODUCTION_PACKAGE.md](REPRODUCTION_PACKAGE.md).
+
 ## Overview
 
 - [Bounded Recursive Self-Improvement in Constructed Microcosms](paper/CAIN42_BOUNDED_RSI_2026-12-07.md)
