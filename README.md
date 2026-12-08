@@ -31,6 +31,7 @@ published with the same weight as positives.
 | 13 | [KSR-98 — GAP-OP-FIX: the two failures repaired](papers/ksr98-gap-op-fix.md) | **Fix confirmed** | H8 0.00→**+1.00**; H4 −0.20→**0.00 (tie)**; ceiling-limited elsewhere |
 | 14 | [KSR-101 — CBSA-CLEAN: the wall is real](papers/ksr101-cbsa-clean.md) | **Negative for curiosity** | CBSA == G2; human +0.342; 2× compute +0.343; humans 0.85 vs G2 0.51 |
 | 15 | [KSR-102 — FITDIAG: the wall was a discarded diagnosis](papers/ksr102-fitdiag.md) | **Wall broken to human ceiling** | piecewise 0.037→0.658; bitwise 0→0.996; DIAG == HUMAN (0.842); no compounding |
+| 16 | [KSR-103 — BOUNDARY-SHIFT: validation beats the fixed human map](papers/ksr103-boundary-shift.md) | **Narrow win** | DIAG_VAL **0.9958** vs human/train/G2/2× **0.0000**; hidden breakpoint; no external |
 
 ## Evidence briefs and catalog
 
