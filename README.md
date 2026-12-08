@@ -35,6 +35,14 @@ published with the same weight as positives.
 | 17 | [KSR-104 — FAIR-VAL + AMBIGUITY](papers/ksr104-fair-val-ambiguity.md) | **Separates the claims** | Human with validation **0.929** vs engine **0.996** (gap collapses); learned prior **0.863** vs **0.000**; random prior **0 vs 0** |
 | 18 | [KSR-105 — BUCKET-PRIOR: the gap is a model-class gap](papers/ksr105-bucket-prior.md) | **Fair comparison** | Bucket prior +0.990 vs global; **human with same split ties 0.000**; bitwise +1.000; verifier 36/36 |
 
+
+## Independent execution
+
+- [KSR-105 clean-room runner](ksr105/CLEAN_ROOM.md) — no CAIN imports, CPython 3.10+;
+  `--selftest`, `--verify` (reproduces 0.9896 / 1.0000), `--fresh` (fresh seeds).
+- [Canonical external-review status](review/EXTERNAL_REVIEW_STATUS.json) — 1 signed scoped
+  attestation, independence unverified, 0 verified independent replications, 0 live engine.
+
 ## Evidence briefs and catalog
 
 - [40 auto-derived evidence briefs](papers/BRIEFS.md) — one per signed snapshot, most recent with a
