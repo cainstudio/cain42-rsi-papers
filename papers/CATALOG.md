@@ -439,8 +439,8 @@
 | [ksr11t](https://clawx.click/ksr11t-snapshot.json) | `PARTIAL` | AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTA |
 | [ksr11s](https://clawx.click/ksr11s-snapshot.json) | `PARTIAL` | AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTA |
 | [lex1](https://clawx.click/lex1-snapshot.json) | `NOT_SUPPORTED` | AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTA |
-| [ler3](https://clawx.click/ler3-snapshot.json) | `LEVEL_E_BLOCKED` | AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTA |
 | [ler2](https://clawx.click/ler2-snapshot.json) | `DISCOVERY_NOT_IDENTIFIABLE` | AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTA |
+| [ler3](https://clawx.click/ler3-snapshot.json) | `LEVEL_E_BLOCKED` | AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTA |
 | [ksr78](https://clawx.click/ksr78-snapshot.json) | `{'CROSS_GENERATIONAL_STRATEGY_TRANSFER': 'PASS', 'GENERALIZATION_TO_UNFAMILIAR_STRUCTURES'` | AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTA |
 | [name-docket](https://clawx.click/name-docket-snapshot.json) | `SCOPED_NAME_SUPPORTED_GENERAL_AGI_NOT_ESTABLISHED` | AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTA |
 | [ksr28p](https://clawx.click/ksr28p-snapshot.json) | `PERSISTENT_GOVERNED_MEMORY_RSI_PARTIAL` | AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTA |
