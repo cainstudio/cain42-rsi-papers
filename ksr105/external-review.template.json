@@ -1,0 +1,30 @@
+{
+ "schema": "cain42.external-review.v1",
+ "campaign_id": "KSR-105",
+ "reviewer": {
+  "name": "",
+  "affiliation": "",
+  "independent": true,
+  "conflict_of_interest": ""
+ },
+ "reviewed": {
+  "preregistration_sha256": "d0cfd4e5b8723303dc5b0ab53177957fc1254a4887e37020eb953e9c1d6ea435",
+  "results_sha256": "873bc03d24c60211f6199664acef59cdf8725d6a28d2e760f9fefb81627f50fd",
+  "verifier_sha256": "",
+  "clean_room_arm": "",
+  "commands_run": [],
+  "environment": "",
+  "date_utc": ""
+ },
+ "outcome": {
+  "verifier": "PASS | FAIL",
+  "arm_reproduced": "PASS | FAIL | NOT_ATTEMPTED",
+  "observed": {},
+  "deviations": ""
+ },
+ "attestation": {
+  "text": "I ran the published verifier and one clean-room arm on the published artefacts. I am not affiliated with FIRME AI CORPORATION. This attestation covers what I ran and what I did not run.",
+  "signature_ed25519": "",
+  "public_key": ""
+ }
+}

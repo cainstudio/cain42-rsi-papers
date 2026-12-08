@@ -1,0 +1,24 @@
+{
+ "schema": "cain43.ksr105.manifest.v1",
+ "campaign_id": "KSR-105",
+ "project": "CAIN-43 VISION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "generated_utc": "2026-12-08T02:50:46+00:00",
+ "purpose": "Bucket-conditioned zero-shot prior vs a human with the same split; bitwise portfolio.",
+ "external_reproductions": 0,
+ "sealed": false,
+ "files": {
+  "PREREGISTRATION.json": {
+   "bytes": 4133,
+   "sha256": "d0cfd4e5b8723303dc5b0ab53177957fc1254a4887e37020eb953e9c1d6ea435"
+  },
+  "ksr105.py": {
+   "bytes": 9949,
+   "sha256": "ba95a7c78eb98e4ce6c22e5a4e5c0d22adc9e241ddb971b1d7ad2366fd1b0b06"
+  },
+  "RESULTS.json": {
+   "bytes": 10610,
+   "sha256": "873bc03d24c60211f6199664acef59cdf8725d6a28d2e760f9fefb81627f50fd"
+  }
+ }
+}

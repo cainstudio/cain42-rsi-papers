@@ -1,0 +1,64 @@
+{
+ "schema": "cain43.ksr105.preregistration.v1",
+ "campaign_id": "KSR-105",
+ "project": "CAIN-43 VISION",
+ "title": "BUCKET-PRIOR: bucket-conditioned zero-shot prior vs a human with the same split, including a bitwise held-out family",
+ "created_utc": "2026-12-08T02:10:00Z",
+ "status": "FROZEN BEFORE EXECUTION",
+ "status_line": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · EXTERNAL REPRODUCTIONS: 0",
+ "reason": "KSR-95 H04 is the wall: G2 loses to HUMAN_DESIGNED_EXPERT by -0.0361. KSR-104 showed a global prior beats fixed rules but a human with the same prior was not tested. KSR-105 tests a bucket-conditioned zero-shot prior and gives the human the same bucket split, so the comparison isolates the model, not the information.",
+ "intervention": {
+  "buckets": "bucket = left slope a1 mod 4; the hidden right regime is a function of the bucket.",
+  "global_prior": "mean delta over all development tasks (KSR-104 baseline).",
+  "bucket_prior": "per-bucket mean delta; applied zero-shot at test time 0.",
+  "bitwise_prior": "per-bucket bitwise right regime (x^c)*a+b, fitted on development query points.",
+  "human_global": "the human is given the same 20 development tasks but no bucket split; it uses the global mean.",
+  "human_bucket": "the human is given the same bucket split and the same development tasks; it uses the per-bucket mean. This is the fair comparison.",
+  "cold": "no prior; right = left."
+ },
+ "substrate": {
+  "train_points": 10,
+  "validation_points": 5,
+  "query_points": 5,
+  "families": {
+   "global": "delta (1,1) for every bucket",
+   "bucket": "deltas [(1,1),(2,3),(3,1),(0,2)] by bucket",
+   "bitwise": "right = (x^c)*a+b with a per-bucket (c,a,b)",
+   "random": "random right affine per task"
+  }
+ },
+ "design": {
+  "seeds": 24,
+  "seed_list": [10501, 10502, 10503, 10504, 10505, 10506, 10507, 10508, 10509, 10510, 10511, 10512, 10513, 10514, 10515, 10516, 10517, 10518, 10519, 10520, 10521, 10522, 10523, 10524],
+  "dev_tasks": 20,
+  "tasks_per_family": 12,
+  "buckets": 4,
+  "attempts": 4
+ },
+ "hypotheses": {
+  "H1_bucket_vs_global": {"null": "BUCKET_PRIOR equals GLOBAL_PRIOR on the bucket family", "alternative": "greater", "sesoi": 0.05},
+  "H2_bucket_vs_human_global": {"null": "BUCKET_PRIOR equals HUMAN_GLOBAL on the bucket family", "alternative": "greater", "sesoi": 0.05},
+  "H3_bitwise_vs_global": {"null": "BITWISE_PRIOR equals GLOBAL_PRIOR on the bitwise family", "alternative": "greater", "sesoi": 0.05},
+  "H4_bucket_vs_human_bucket": {"null": "BUCKET_PRIOR equals HUMAN_BUCKET", "alternative": "greater", "sesoi": 0.05},
+  "H5_bucket_vs_cold": {"null": "BUCKET_PRIOR equals COLD", "alternative": "greater", "sesoi": 0.05},
+  "H6_global_no_harm": {"null": "BUCKET_PRIOR is inferior to GLOBAL_PRIOR on the global family by more than 0.05", "alternative": "non-inferior within 0.05", "sesoi": 0.05, "type": "non_inferiority"},
+  "H7_random_ceiling": {"null": "BUCKET_PRIOR equals HUMAN_BUCKET on the random family", "alternative": "greater", "sesoi": 0.05}
+ },
+ "analysis": {
+  "primary": "paired t across 24 fresh seeds; 95% CI; Holm over H1-H7",
+  "negative_controls": ["GLOBAL_PRIOR", "HUMAN_GLOBAL", "COLD"],
+  "stopping_rule": "one frozen execution; no arm added or removed after execution"
+ },
+ "expected_outcome": {
+  "if_bucket_model": "H1/H2/H3 confirm; H4 ties because the human has the same bucket split. The win is the bucket-conditioned model, not information asymmetry.",
+  "if_human_wins": "H4 is negative; the human's use of the bucket split is better and the engine has an implementation deficit.",
+  "if_random": "H7 floors; no prior can predict a random right regime."
+ },
+ "limitations": [
+  "Constructed microcosm; four buckets; affine and bitwise right regimes.",
+  "The human baselines are algorithms with the same data and bucket split, not humans with unlimited time.",
+  "No external reviewer; 0 independent reproductions.",
+  "The same team writes the task, the baselines and the engine."
+ ],
+ "reporting_rule": "Report every arm and hypothesis, including the H4 tie and the random-family floor. A human tie is the result."
+}

@@ -33,6 +33,7 @@ published with the same weight as positives.
 | 15 | [KSR-102 — FITDIAG: the wall was a discarded diagnosis](papers/ksr102-fitdiag.md) | **Wall broken to human ceiling** | piecewise 0.037→0.658; bitwise 0→0.996; DIAG == HUMAN (0.842); no compounding |
 | 16 | [KSR-103 — BOUNDARY-SHIFT: validation beats the fixed human map](papers/ksr103-boundary-shift.md) | **Narrow win** | DIAG_VAL **0.9958** vs human/train/G2/2× **0.0000**; hidden breakpoint; no external |
 | 17 | [KSR-104 — FAIR-VAL + AMBIGUITY](papers/ksr104-fair-val-ambiguity.md) | **Separates the claims** | Human with validation **0.929** vs engine **0.996** (gap collapses); learned prior **0.863** vs **0.000**; random prior **0 vs 0** |
+| 18 | [KSR-105 — BUCKET-PRIOR: the gap is a model-class gap](papers/ksr105-bucket-prior.md) | **Fair comparison** | Bucket prior +0.990 vs global; **human with same split ties 0.000**; bitwise +1.000; verifier 36/36 |
 
 ## Evidence briefs and catalog
 
