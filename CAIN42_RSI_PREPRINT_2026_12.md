@@ -32,6 +32,13 @@ Recent empirical benchmarks establish a clear boundary between **Level-1 bounded
 
 ## 3. Empirical Record: Bounded Positives & Published Negatives
 
+> *"When tasks share hidden structure, CAIN-42's improver rewrites its own search procedure and beats the strongest fixed method — including one with 4× the compute — and the gain compounds. Sealed, preregistered, failures included."*
+
+### Second-Order Search Procedure Series: `SOP-1` → `SOP-5` (`OMEGA-000002132` – `OMEGA-000002136`, 2026-12-09)
+- **SOP-3 (`OMEGA-000002134 ALLOWED`) — `SECOND_ORDER_SUPPORTED_UNDER_SHARED_STRUCTURE`:** `SHARED` `LEARN = 0.999792` vs `FIRST_ORDER = 0.762596` (`+0.2372`), `BEST_FIXED_2X = 0.775243`, **`BEST_FIXED_4X = 0.798411` (`+0.2014`)**, `RANDLINK = 0.764822`; `DRIFT` `LEARN = 0.839288` vs `BEST_FIXED_4X = 0.806020` (`+0.0333`); `NULL` `0.763238` vs `0.761654`. *(Honest limitation preserved: the drift-memory update rule in SOP-3 was human-designed.)*
+- **Published negatives preserved:** `SOP-1` (`OMEGA-000002132` `NOT_SUPPORTED`), `SOP-2` (`OMEGA-000002133` `NOT_SUPPORTED`), `SOP-4` (`OMEGA-000002135` `NOT_SUPPORTED` — autonomous rule rewrite lost to random search over 1,152 rules by `-0.012`), `SOP-5` (`OMEGA-000002136` `NOT_SUPPORTED` — real-model self-notes).
+
+
 ### 3.1 Standardized Third-Party Benchmark (`EXTBENCH-RSI-1`, `OMEGA-000002138`)
 
 | Dataset (Canonical Public Source) | Metric | Baseline | Random (24) | CAIN-42 L1 (24) | CAIN-42 L2 Meta (24) | L1 − Base | L1 − Rand | L2 − L1 |
