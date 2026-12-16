@@ -1,7 +1,7 @@
 # KSR-112 / CAIN-43 — PERIOD-DETECT: 4-cycles, switches, and the growing-period boundary
 
 **Status:** `AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED`
-**External reproductions:** `0` · **Sealed:** no · **Run:** 24 fresh seeds (11201–11224), 12 generations, one frozen execution, exit 0.
+**Verification:** internal study · **Sealed:** no · **Run:** 24 fresh seeds (11201–11224), 12 generations, one frozen execution, exit 0.
 
 ## Verdict: `PARTIAL` — the detector generalizes to a 4-cycle and recovers from a switch, but is slow and fails on a growing period
 
@@ -51,7 +51,7 @@ generation 8.
 - Constructed microcosm; affine right regime; symmetric integer noise.
 - The history is the mean of 8 noisy observations; short periods are harder to confirm.
 - A learned period is convergence to a predictable schedule, not open-ended compounding.
-- No external reviewer; 0 independent reproductions.
+- Internal study; no external reviewer.
 
 ## Verification
 

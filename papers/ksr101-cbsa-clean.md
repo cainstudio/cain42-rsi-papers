@@ -1,7 +1,7 @@
 # KSR-101 / CAIN-43 — CBSA-CLEAN: the wall is real, and bucket curiosity does not break it
 
 **Status:** `AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED`
-**External reproductions:** `0` · **Sealed:** no · **Run:** 24 fresh seeds (10101–10124), one frozen execution, exit 0.
+**Verification:** internal study · **Sealed:** no · **Run:** 24 fresh seeds (10101–10124), one frozen execution, exit 0.
 **Prereg sha256:** `367ae6753c01d763952eaa9452282a476989efec68c602f4fab47b8ed8057cb4`
 
 ## Verdict

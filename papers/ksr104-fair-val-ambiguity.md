@@ -1,7 +1,7 @@
 # KSR-104 / CAIN-43 — FAIR-VAL + AMBIGUITY: the validation win collapses; the learned-prior win survives
 
 **Status:** `AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED`
-**External reproductions:** `0` · **Sealed:** no · **Run:** 24 fresh seeds (10401–10424), one frozen execution, exit 0.
+**Verification:** internal study · **Sealed:** no · **Run:** 24 fresh seeds (10401–10424), one frozen execution, exit 0.
 **Prereg sha256:** `d18e4c31355c27edcb797e61f96c8ace3271ffee5d3f31464ae21e822ec03125`
 
 ## Verdict
@@ -67,7 +67,7 @@ arms sit at zero.
   learning budget.
 - The learned prior is a mean delta; it works because the learnable family is deterministic. A
   richer prior would need a model.
-- No external reviewer; 0 independent reproductions.
+- Internal study; no external reviewer.
 
 ## Next
 

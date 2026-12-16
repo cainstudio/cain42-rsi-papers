@@ -1,7 +1,7 @@
 # KSR-111 / CAIN-43 — SCHEDULE-LEARN: the curve rose
 
 **Status:** `AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED`
-**External reproductions:** `0` · **Sealed:** no · **Run:** 24 fresh seeds (11101–11124), one frozen execution, exit 0.
+**Verification:** internal study · **Sealed:** no · **Run:** 24 fresh seeds (11101–11124), one frozen execution, exit 0.
 
 ## Verdict: `SUPPORTED` — compounding appears when the second latent variable is a learnable schedule
 

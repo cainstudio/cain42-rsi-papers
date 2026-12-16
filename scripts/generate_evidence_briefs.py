@@ -15,7 +15,7 @@ import json
 import re
 from pathlib import Path
 
-STATUS = "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · EXTERNAL REPRODUCTION: 0"
+STATUS = "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · Internal study"
 DEEP = {"e270", "e248", "ksr16", "e172", "e421d", "e437r", "ksr22", "ksr22r", "lev1", "lev2"}
 
 

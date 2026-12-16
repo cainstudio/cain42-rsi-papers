@@ -2,7 +2,7 @@
 
 **CAIN-42 / FIRME AI CORPORATION** · 2026-12-07 · DRAFT — NOT PEER REVIEWED
 
-> **Status:** AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · EXTERNAL REPRODUCTION: 0
+> **Status:** AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · Internal study
 >
 > This is not a claim of AGI. It is a report of bounded, sealed results and a request to falsify them.
 

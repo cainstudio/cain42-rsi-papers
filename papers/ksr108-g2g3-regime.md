@@ -1,7 +1,7 @@
 # KSR-108 / CAIN-43 — G2/G3 under a noisy hidden regime
 
 **Status:** `AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED`
-**External reproductions:** `0` · **Sealed:** no · **Run:** 24 fresh seeds (10801–10824), one frozen execution, exit 0.
+**Verification:** internal study · **Sealed:** no · **Run:** 24 fresh seeds (10801–10824), one frozen execution, exit 0.
 **Prereg sha256:** see `MANIFEST.json`. **Meta-selected step:** `alpha = 0.25`.
 
 ## Verdict: `PARTIAL` — the second-order mechanism is the *step*, not the update

@@ -1,6 +1,6 @@
 # CAIN-42 evidence catalog
 
-**Status:** AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · EXTERNAL REPRODUCTION: 0
+**Status:** AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · Internal study
 
 619 signed snapshots with a verdict and a status line. A verdict is the snapshot's own; negatives are listed beside positives.
 

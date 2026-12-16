@@ -2,7 +2,7 @@
 
 **Campaign:** `KSR-97` · **Project:** CAIN-43 VISION
 **Status:** `FROZEN DESIGN — NOT YET EXECUTED`
-**Status line:** `AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · EXTERNAL REPRODUCTIONS: 0`
+**Status line:** `AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · Internal study
 
 ## 0. Why this campaign exists
 

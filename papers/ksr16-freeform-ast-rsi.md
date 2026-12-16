@@ -2,7 +2,7 @@
 
 **CAIN-42 evidence paper · KSR-16 · 2026-12-02** · DRAFT — NOT PEER REVIEWED
 
-> **Status:** AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · EXTERNAL REPRODUCTION: 0
+> **Status:** AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · Internal study
 >
 > **Verdict:** `OMEGA-000001623 ALLOWED · 8/12 Holm-supported`
 
@@ -55,7 +55,7 @@ This is the strongest bounded AST result before the E-series archive work. The 2
 ## Status
 
 ```
-AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · EXTERNAL REPRODUCTION: 0
+AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · Internal study
 ```
 
 *Corrections and negative results are published with the same weight as positive ones.*

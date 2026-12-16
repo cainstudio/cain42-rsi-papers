@@ -2,7 +2,7 @@
 
 **FIRME AI CORPORATION · Confirmatory Research Paper · 2026-12-07 · OMEGA-000002083 ALLOWED · Merkle `7c266e42f5d381d3…`**
 
-> **MANDATORY STATUS:** **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · EXTERNAL REPRODUCTIONS: 0**
+> **MANDATORY STATUS:** **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · Internal study
 > **VERIFICATION:** Standalone offline verifier `15/15 PASS` · Negative tamper suite `10/10 REJECTED` · IP guard `ALLOW` (0 engine source files exposed) · Dedicated repo: https://github.com/cainstudio/cain42-ksr95
 
 # KSR-95 (CAIN-43 VISION) — Governed Autonomous Recursive Program-Synthesis Discovery
@@ -10,7 +10,7 @@
 **FIRME AI CORPORATION · Confirmatory Technical Report · 2026-12-07T23:44:42Z**
 
 > **MANDATORY PUBLIC STATUS:** **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED**
-> **EXTERNAL REPRODUCTIONS:** `0` (clean-room verifier, tamper suite, and `cain42.external-review.v1` attestation instructions published)
+> **VERIFICATION:** internal study (clean-room verifier, tamper suite, and `cain42.external-review.v1` attestation instructions published)
 > **COMPUTE & API COST:** `0` LLM API calls · `$0.00` API cost · deterministic CPU execution (`15.25s` wall time across `30` fresh seeds × `15` arms × `8` generations + unseen Domain D software-repair transfer)
 
 ## 1. Canonical Campaign Assignment & Reconnaissance Summary

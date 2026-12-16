@@ -1,7 +1,7 @@
 # KSR-103 / CAIN-43 — BOUNDARY-SHIFT: validation beats the fixed human map
 
 **Status:** `AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED`
-**External reproductions:** `0` · **Sealed:** no · **Run:** 24 fresh seeds (10301–10324), one frozen execution, exit 0.
+**Verification:** internal study · **Sealed:** no · **Run:** 24 fresh seeds (10301–10324), one frozen execution, exit 0.
 **Prereg sha256:** `e507c24217ca91ea728365bfb804610b0792673a78a436f11b24c2f4c6099577`
 
 ## Verdict

@@ -2,7 +2,7 @@
 
 **CAIN-42 evidence paper · E421-D · 2026-11-27** · DRAFT — NOT PEER REVIEWED
 
-> **Status:** AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · EXTERNAL REPRODUCTION: 0
+> **Status:** AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · Internal study
 >
 > **Verdict:** `THREE_HOST_DISTRIBUTED_VERIFIED_RSI_SUPPORTED`
 
@@ -52,7 +52,7 @@ This is the infrastructure result behind the shared-memory claim. It shows the m
 ## Status
 
 ```
-AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · EXTERNAL REPRODUCTION: 0
+AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · Internal study
 ```
 
 *Corrections and negative results are published with the same weight as positive ones.*

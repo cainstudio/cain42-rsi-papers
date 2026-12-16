@@ -1,6 +1,6 @@
 # KSR-105 — External review packet (Stage 7 precondition, not closure)
 
-**Status:** `AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · EXTERNAL REPRODUCTIONS: 0`
+**Status:** `AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · Internal study
 
 This packet exists so an unaffiliated researcher can check KSR-105 and, if it holds, sign a
 `cain42.external-review.v1` attestation. **It is not a review and does not claim one.**

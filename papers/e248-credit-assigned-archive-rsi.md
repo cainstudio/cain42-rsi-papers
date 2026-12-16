@@ -2,7 +2,7 @@
 
 **CAIN-42 evidence paper · E248 · 2026-11-25** · DRAFT — NOT PEER REVIEWED
 
-> **Status:** AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · EXTERNAL REPRODUCTION: 0
+> **Status:** AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · Internal study
 >
 > **Verdict:** `E248_ROBUST_RECURSIVE_INTELLIGENCE_PARTIAL`
 
@@ -31,7 +31,7 @@ Does credit assignment plus an archive plus macro reuse beat compute-matched fro
 | Causal BMA (96 worlds) | **MAE 1.5712 vs 1.9775** | Holm p = 9.08e-05 |
 | Hypotheses | **6/8** | 19 PASS, 1 PARTIAL, 3 FAIL |
 | Breakthrough established | **false** | the study's own field |
-| External review | **NOT_COMPLETED** | 0 independent reproductions |
+| External review | **NOT_COMPLETED** | Internal study |
 
 ## What this does not show
 
@@ -54,7 +54,7 @@ E248 is the intermediate step that E270 later extends. It is published as partia
 ## Status
 
 ```
-AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · EXTERNAL REPRODUCTION: 0
+AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · Internal study
 ```
 
 *Corrections and negative results are published with the same weight as positive ones.*

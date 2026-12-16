@@ -2,7 +2,7 @@
 
 **CAIN-42 evidence paper · E270 · 2026-11-25** · DRAFT — NOT PEER REVIEWED
 
-> **Status:** AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · EXTERNAL REPRODUCTION: 0
+> **Status:** AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · Internal study
 >
 > **Verdict:** `E270_QUOTIENT_PREIMAGE_AND_EXTERNAL_BENCHMARK_SUPPORTED`
 
@@ -31,7 +31,7 @@ Does an exact quotient/preimage feasibility filter for non-invertible operators 
 | CLadder v1 | **1305/1440 (90.6%)** | vs 923 observed; Holm p ≈ 3.5e-96 |
 | Code repair | **54/54** | external suite |
 | ARC-AGI-2 | **0/120** | the system does not transfer to this benchmark |
-| External review | **NOT_OBTAINED** | 0 independent reproductions |
+| External review | **NOT_OBTAINED** | Internal study |
 
 ## What this does not show
 
@@ -54,7 +54,7 @@ This is the strongest positive result in the program and the one most in need of
 ## Status
 
 ```
-AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · EXTERNAL REPRODUCTION: 0
+AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · Internal study
 ```
 
 *Corrections and negative results are published with the same weight as positive ones.*

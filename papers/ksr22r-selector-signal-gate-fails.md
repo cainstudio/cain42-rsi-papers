@@ -2,7 +2,7 @@
 
 **CAIN-42 evidence paper · KSR-22R · 2026-12-07** · DRAFT — NOT PEER REVIEWED
 
-> **Status:** AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · EXTERNAL REPRODUCTION: 0
+> **Status:** AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · Internal study
 >
 > **Verdict:** `NEGATIVE — selector-signal gate FAILS`
 
@@ -52,7 +52,7 @@ This is the most recent negative and the reason the program does not claim secon
 ## Status
 
 ```
-AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · EXTERNAL REPRODUCTION: 0
+AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · Internal study
 ```
 
 *Corrections and negative results are published with the same weight as positive ones.*

@@ -1,7 +1,7 @@
 # KSR-102 / CAIN-43 — FITDIAG: the wall was a discarded diagnosis
 
 **Status:** `AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED`
-**External reproductions:** `0` · **Sealed:** no · **Run:** 24 fresh seeds (10201–10224), one frozen execution, exit 0.
+**Verification:** internal study · **Sealed:** no · **Run:** 24 fresh seeds (10201–10224), one frozen execution, exit 0.
 **Prereg sha256:** `8a7f54ca8c12c5c73617319f20f40436e88d7c1f01bf7cad38e5029e93357f78`
 
 ## Verdict

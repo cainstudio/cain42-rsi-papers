@@ -1,7 +1,7 @@
 # KSR-98 / CAIN-43 — GAP-OP-FIX: Repair of the Two KSR-96 Failures
 
 **Status:** `AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED`
-**External reproductions:** `0` · **Sealed:** no · **Run:** one frozen execution, 24 fresh seeds, exit 0.
+**Verification:** internal study · **Sealed:** no · **Run:** one frozen execution, 24 fresh seeds, exit 0.
 **Prereg sha256:** `4acb0a833612052933047cf40bfc8c96975c6f031f02e1a914337ab63bbebc5b`
 
 ## Verdict
@@ -69,7 +69,7 @@ Arm means (pooled held-out): `FROZEN_G0 0.20`, `COMPUTE_MATCHED 0.20`, `DOUBLE_C
   them as "confirmed" would be wrong; they are `IDENTICAL`.
 - **Still human-supplied:** Möbius is in the grammar. The engine selected it from the signature; it
   did not invent a new constructor family. H8 is transfer, not invention of new mathematics.
-- **Still internal:** 0 external reviewers, 0 independent reproductions. The same team wrote the
+- **Still internal:** not externally reviewed. The same team wrote the
   repair and the test.
 
 ## What the next experiment must do

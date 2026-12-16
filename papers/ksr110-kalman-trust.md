@@ -1,7 +1,7 @@
 # KSR-110 / CAIN-43 — KALMAN-TRUST: the filter learns the base, but the substrate has no headroom
 
 **Status:** `AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED`
-**External reproductions:** `0` · **Sealed:** no · **Run:** 24 fresh seeds (11001–11024), one frozen execution, exit 0.
+**Verification:** internal study · **Sealed:** no · **Run:** 24 fresh seeds (11001–11024), one frozen execution, exit 0.
 **Numbering:** KSR-109 was already claimed by a concurrent campaign; this uses the next free slot, KSR-110.
 
 ## Verdict: `PARTIAL` — the second latent variable is learned, but it cannot compound here
@@ -57,7 +57,7 @@ one could not, by construction.
 - Constructed microcosm; affine right regime; symmetric integer noise.
 - The filter shares one variance across the two dimensions; a per-dimension filter would be a
   refinement, not a change in the ceiling.
-- No external reviewer; 0 independent reproductions.
+- Internal study; no external reviewer.
 - The same team writes the task, the baselines and the engine.
 
 ## Verification

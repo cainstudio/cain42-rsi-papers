@@ -1,7 +1,7 @@
 # KSR-105 / CAIN-43 — BUCKET-PRIOR: the gap to the human is a model-class gap
 
 **Status:** `AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED`
-**External reproductions:** `0` · **Sealed:** no · **Run:** 24 fresh seeds (10501–10524), one frozen execution, exit 0.
+**Verification:** internal study · **Sealed:** no · **Run:** 24 fresh seeds (10501–10524), one frozen execution, exit 0.
 **Prereg sha256:** `d0cfd4e5b8723303dc5b0ab53177957fc1254a4887e37020eb953e9c1d6ea435`
 
 ## Verdict

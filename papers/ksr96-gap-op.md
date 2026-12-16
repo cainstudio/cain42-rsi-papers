@@ -1,7 +1,7 @@
 # KSR-96 / CAIN-43 — GAP-OP: Results and Verdict
 
 **Status:** `AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED`
-**External reproductions:** `0` · **Sealed:** no (OMEGA sealing requires the canonical authorization process)
+**Verification:** internal study · **Sealed:** no (OMEGA sealing requires the canonical authorization process)
 **Preregistration sha256:** `44afff7ef7e62461bdb4bfd44ca2346f895ab6462a8ff0786dc910435af2d43a`
 **Run:** one frozen execution, 24 seeds, 8 generations, 12 arms, 2026-12-07, exit 0.
 

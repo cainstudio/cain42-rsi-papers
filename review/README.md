@@ -6,7 +6,7 @@
 - Reviewer independence: **not established** (missing independence fields, no commit pins,
   fork-only same-day account, review-kit commits authored by CAIN).
 - Signed external reproduction: [Darla Brown](https://zenodo.org/records/25246277), frozen KSR-81R engine, 15 December 2026 (raw output not public yet).
-- Live engine reproductions: **0**.
+- Live engine reproductions: 1 signed (Darla Brown, frozen KSR-81R engine, 15 December 2026; run output not public yet).
 - Independent scientific validation: **0**.
 - Institutional certifications: **0**.
 

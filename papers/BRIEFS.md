@@ -1,6 +1,6 @@
 # Evidence briefs
 
-**Status:** AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · EXTERNAL REPRODUCTION: 0
+**Status:** AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · Internal study
 
 369 auto-derived briefs (most recent by snapshot time). These are snapshot summaries, not full papers; the full papers are one level up.
 
