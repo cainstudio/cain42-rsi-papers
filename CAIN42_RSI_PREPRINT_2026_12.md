@@ -3,7 +3,8 @@
 **Authors:** Vincent Noriega and Co-Founders (FIRME AI CORPORATION)  
 **Date:** December 9, 2026  
 **Target Venues:** arXiv (`cs.AI` / `cs.CR` / `cs.LG`) · ICLR / OpenReview RSI Workshop  
-**Mandatory Status:** **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · Independent External Reproductions: `0` (`EXTERNAL_REPRODUCTION_PENDING`).**  
+**Mandatory Status:** **AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · Independent External Reproductions: `0` (`EXTERNAL_REPRODUCTION_PENDING`) at the time of writing.**
+**Update, 16 December 2026:** [Darla Brown](https://zenodo.org/records/25246277) published a signed report on 15 December 2026 of running the frozen KSR-81R engine on their own device and getting the same result (14 of 14 main checks). The run output is not public yet. It covers KSR-81R only.  
 **Name Qualifier:** CAIN-42 is an AGI–RSI superorganism; superorganism capability is not supported by E155 (sealed, preregistered); E356 supports only governed collective correctness under Byzantine error (colonies vs single researchers, preregistered).
 
 ---

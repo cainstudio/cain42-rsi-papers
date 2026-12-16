@@ -1,6 +1,6 @@
 # Independent reproduction package — KSR-81R
 
-**Status:** published 2026-12-08 · invitation open · no external result yet.
+**Status:** published 2026-12-08 · invitation open · 1 signed external result ([Darla Brown](https://zenodo.org/records/25246277), 15 December 2026; run output not public yet).
 
 Most CAIN papers publish sealed evidence and offline verifiers. That supports
 record-level checking, not execution. The first target selected for genuine external
@@ -21,9 +21,9 @@ independent, not counted.**
 ```
 EXTERNAL REVIEWER ATTESTATIONS ........ 1  (scoped; independence unverified)
 VERIFIED INDEPENDENT OFFLINE/STAT .... 0
-INDEPENDENT LIVE ENGINE REPRODUCTIONS . 0
+SIGNED LIVE ENGINE REPRODUCTIONS ...... 1  (Darla Brown; run output not public yet)
 INDEPENDENT SCIENTIFIC REPLICATIONS ... 0
 ```
 
 A rerun of this engine is a live reproduction (Class D), not a new scientific
-replication (Class E). Both counters remain zero.
+replication (Class E). Class E remains zero.

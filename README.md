@@ -16,11 +16,11 @@
 
 # CAIN-42 — RSI evidence papers and open replication call
 
-**AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · EXTERNAL REPRODUCTION: 0**
+**AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED** · External reproductions: 1 signed and published ([Darla Brown](https://zenodo.org/records/25246277), frozen KSR-81R engine; run output not public yet) · Independent scientific replications: 0
 
 This repository holds CAIN-42's bounded recursive-self-improvement write-ups. It is **not** a
 claim of AGI. The results are on constructed microcosms; the strongest system fails ARC-AGI-2
-(0/120); external review has not been obtained; independent reproductions are zero. Negatives are
+(0/120); the only external reports are a paid scoped review and [Darla Brown](https://zenodo.org/records/25246277)'s signed run of the frozen KSR-81R engine. Negatives are
 published with the same weight as positives.
 
 ## Independent reproduction package (published 2026-12-08)
@@ -31,9 +31,9 @@ It ships the frozen KSR-81R engine, all 40 sealed raw seeds, a 14-claim
 specification, an independent evaluator and a signed-attestation workflow. It runs
 offline in 6–12 minutes on four cores at $0.
 
-**No unaffiliated researcher has executed it yet.** Independent live engine
-reproductions remain **0**; independent scientific replications remain **0**. An
-invitation is not a reproduction. See
+**One outside person reports executing it.** [Darla Brown](https://zenodo.org/records/25246277) published a signed report on 15 December
+2026: 14 of 14 main checks reproduced on their own Android device. The logs and raw output
+are not public yet. Independent scientific replications remain **0**. See
 [REPRODUCTION_PACKAGE.md](REPRODUCTION_PACKAGE.md).
 
 ## Overview
@@ -74,7 +74,7 @@ invitation is not a reproduction. See
 - [KSR-105 clean-room runner](ksr105/CLEAN_ROOM.md) — no CAIN imports, CPython 3.10+;
   `--selftest`, `--verify` (reproduces 0.9896 / 1.0000), `--fresh` (fresh seeds).
 - [Canonical external-review status](review/EXTERNAL_REVIEW_STATUS.json) — 1 signed scoped
-  attestation, independence unverified, 0 verified independent replications, 0 live engine.
+  attestation, independence unverified, 0 verified independent replications. This file predates [Darla Brown](https://zenodo.org/records/25246277)'s signed KSR-81R run.
 
 ## Evidence briefs and catalog
 
