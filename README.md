@@ -11,7 +11,7 @@
 <!-- PREPRINT-2026-12:BEGIN -->
 ## Newest Preprint Draft (arXiv / OpenReview Ready — 2026-12-09)
 
-- **[`CAIN42_RSI_PREPRINT_2026_12.md`](./CAIN42_RSI_PREPRINT_2026_12.md)** — *Cryptographically Governed Bounded Recursive Self-Improvement: Evidence, Published Negatives, and Action-Gated Execution in CAIN-42* (includes `EXTBENCH-RSI-1` · `OMEGA-000002138`, `KSR-113`–`KSR-116K`, BibTeX, and 60-second external reproduction protocol; `Independent Reproductions: 0`).
+- **[`CAIN42_RSI_PREPRINT_2026_12.md`](./CAIN42_RSI_PREPRINT_2026_12.md)** — *Cryptographically Governed Bounded Recursive Self-Improvement: Evidence, Published Negatives, and Action-Gated Execution in CAIN-42* (includes `EXTBENCH-RSI-1` · `OMEGA-000002138`, `KSR-113`–`KSR-116K`, BibTeX, and 60-second external reproduction protocol).
 <!-- PREPRINT-2026-12:END -->
 
 # CAIN-42 — RSI evidence papers and open replication call
