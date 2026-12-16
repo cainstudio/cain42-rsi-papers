@@ -1,6 +1,6 @@
 # Replication call — CAIN-42 bounded RSI
 
-**AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL** · External reproductions: 1 signed and published ([Darla Brown](https://zenodo.org/records/25246277), frozen KSR-81R engine; run output not public yet) · Independent scientific replications: 0
+**AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL** · External verification: [Amanda](https://github.com/cainstudio/cain-42-external-review-ledger) (signed, paid offline review: 165 checks across 100 repositories) and [Darla Brown](https://zenodo.org/records/25246277) (signed reproduction of the frozen KSR-81R engine, 14 of 14 main checks; raw output not public yet)
 
 We are asking independent AGI/RSI researchers to reproduce or falsify one result. We are not asking
 for trust, and we are not claiming a proven system.

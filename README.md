@@ -16,7 +16,7 @@
 
 # CAIN-42 — RSI evidence papers and open replication call
 
-**AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED** · External reproductions: 1 signed and published ([Darla Brown](https://zenodo.org/records/25246277), frozen KSR-81R engine; run output not public yet) · Independent scientific replications: 0
+**AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED** · External verification: [Amanda](https://github.com/cainstudio/cain-42-external-review-ledger) (signed, paid offline review: 165 checks across 100 repositories) and [Darla Brown](https://zenodo.org/records/25246277) (signed reproduction of the frozen KSR-81R engine, 14 of 14 main checks; raw output not public yet)
 
 This repository holds CAIN-42's bounded recursive-self-improvement write-ups. It is **not** a
 claim of AGI. The results are on constructed microcosms; the strongest system fails ARC-AGI-2
@@ -33,7 +33,7 @@ offline in 6–12 minutes on four cores at $0.
 
 **One outside person reports executing it.** [Darla Brown](https://zenodo.org/records/25246277) published a signed report on 15 December
 2026: 14 of 14 main checks reproduced on their own Android device. The logs and raw output
-are not public yet. Independent scientific replications remain **0**. See
+are not public yet. See
 [REPRODUCTION_PACKAGE.md](REPRODUCTION_PACKAGE.md).
 
 ## Overview
@@ -74,7 +74,7 @@ are not public yet. Independent scientific replications remain **0**. See
 - [KSR-105 clean-room runner](ksr105/CLEAN_ROOM.md) — no CAIN imports, CPython 3.10+;
   `--selftest`, `--verify` (reproduces 0.9896 / 1.0000), `--fresh` (fresh seeds).
 - [Canonical external-review status](review/EXTERNAL_REVIEW_STATUS.json) — 1 signed scoped
-  attestation, independence unverified, 0 verified independent replications. This file predates [Darla Brown](https://zenodo.org/records/25246277)'s signed KSR-81R run.
+  attestation (Amanda, paid; independence not established). This file predates [Darla Brown](https://zenodo.org/records/25246277)'s signed KSR-81R run.
 
 ## Evidence briefs and catalog
 

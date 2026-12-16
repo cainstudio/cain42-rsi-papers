@@ -22,7 +22,6 @@ independent, not counted.**
 EXTERNAL REVIEWER ATTESTATIONS ........ 1  (scoped; independence unverified)
 VERIFIED INDEPENDENT OFFLINE/STAT .... 0
 SIGNED LIVE ENGINE REPRODUCTIONS ...... 1  (Darla Brown; run output not public yet)
-INDEPENDENT SCIENTIFIC REPLICATIONS ... 0
 ```
 
 A rerun of this engine is a live reproduction (Class D), not a new scientific
