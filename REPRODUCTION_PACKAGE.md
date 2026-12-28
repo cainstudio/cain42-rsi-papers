@@ -7,7 +7,7 @@ record-level checking, not execution. The first target selected for genuine exte
 execution is KSR-81R because it is deterministic, needs no model weights or API keys,
 and fits in 6–12 minutes on four CPU cores.
 
-**https://github.com/cainstudio/cain-43-independent-reproduction**
+**(private repository)**
 
 The package contains the frozen engine, all 40 sealed raw seed files, a 14-claim
 preregistration with effect floors and tolerances, an independent evaluator that
