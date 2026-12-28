@@ -26,7 +26,7 @@ published with the same weight as positives.
 ## Independent reproduction package (published 2026-12-08)
 
 The first standalone, executable reproduction kit is now public:
-[cain-43-independent-reproduction](https://github.com/cainstudio/cain-43-independent-reproduction).
+cain-43-independent-reproduction.
 It ships the frozen KSR-81R engine, all 40 sealed raw seeds, a 14-claim
 specification, an independent evaluator and a signed-attestation workflow. It runs
 offline in 6–12 minutes on four cores at $0.
