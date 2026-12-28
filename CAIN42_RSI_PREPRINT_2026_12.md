@@ -68,7 +68,7 @@ We explicitly state that **independent external reproductions currently stand at
 curl -fsSL https://raw.githubusercontent.com/cainstudio/cain-43-independent-reproduction/main/verify_cain42_external.py | python3 -I -
 ```
 
-Submit signed audits or refutations via [`cain-43-independent-reproduction/issues`](https://github.com/cainstudio/cain-43-independent-reproduction/issues).
+Submit signed audits or refutations via `cain-43-independent-reproduction/issues`.
 
 ## Citation (BibTeX)
 
